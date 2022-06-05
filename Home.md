@@ -1,1 +1,1 @@
-Welcome to the ComiRunGame wiki!
+Это вики игры ComiRun! Статус игры в данный момент: Готовится.
